@@ -25,7 +25,7 @@
             kdePackages.okular
             ristretto
             xdg-utils
-            #brave
+            brave
 
             ## Music
             rmpc
