@@ -10,6 +10,7 @@
             udisks
             killall
             nix-index
+            upower
             
             # Misc
             seanime

@@ -48,6 +48,7 @@
       self.nixosModules.steam
       self.nixosModules.games
       self.nixosModules.heroic
+      self.nixosModules.nix-ld
 
       # Code
       self.nixosModules.haskell
