@@ -24,6 +24,7 @@
       self.nixosModules.rclone
       self.nixosModules.print
       self.nixosModules.usbMount
+      self.nixosModules.upower
 
       ### Study
       self.nixosModules.latex
