@@ -39,7 +39,7 @@ let
       thickness = 40;
       widget_spacing = 8;
     };
-    config_version = 15;
+    config_version = 20;
     idle = {
       behavior = {
         lock = {
@@ -79,7 +79,7 @@ let
         placement_width = 2560.0;
         rotation = 0.0;
         settings = {
-          background_color = "surface_variant";
+          background_color = "surface_container";
           background_opacity = 0.88;
           background_radius = 12.0;
           center_password_text = false;
